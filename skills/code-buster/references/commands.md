@@ -38,4 +38,6 @@ Use `cb <command> --help` as the authority for the installed version.
 | Review worktree changes            | `cb review --changed --advisory`           |
 | Review pull-request scope          | `cb review --pr --advisory`                |
 
+For `--only`, copy the exact ID from `cb rules` or the project’s pattern configuration. Starting with Code Buster 1.0.1, an unknown ID exits with status 2 before writing a report. Check stderr for a spelling suggestion and rerun the command. An existing report may be stale.
+
 Prefer `--format json` for supported machine-readable reports. `quality --score`, `rules <rule-id>`, and `review --format plan` emit text; use `quality --format json` for structured quality measures. `review --format actions` already emits JSON. Include tests, examples, or vendored files only when the task explicitly needs those source roles. Use `--all` deliberately to expand source classifications and `--no-cache` for a fresh analysis. `--force` authorizes replacement where supported; it is not a precision or cache setting.

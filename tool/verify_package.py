@@ -126,8 +126,8 @@ def main() -> int:
     marketplace = load_json(CLAUDE_MARKETPLACE)
     if plugin.get("name") != "code-buster":
         fail("plugin name must be code-buster")
-    if plugin.get("version") != "0.2.0":
-        fail("plugin version must be 0.2.0")
+    if plugin.get("version") != "0.2.1":
+        fail("plugin version must be 0.2.1")
     plugins = marketplace.get("plugins")
     if not isinstance(plugins, list) or not any(
         isinstance(entry, dict)
