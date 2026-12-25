@@ -19,6 +19,10 @@ Before recommending a change, confirm:
 6. Related files and dependency paths support the claimed impact.
 7. The proposed fix addresses ownership, trust, lifecycle, or behavior rather than merely silencing the finding.
 
+## Unused exports
+
+With Code Buster 1.2.0 or newer, run `cb dead --only dead-export --verbose` and review the explanation and possible missed uses. JSON reports expose this evidence in `why`. For package entry points, check the reported import path and package manifest. Follow any linked TypeScript configuration back to the source file. Check for external consumers before removing a public export. On older versions, inspect references and package exports manually.
+
 ## Reporting
 
 Include the Code Buster version, command, root, selected-file coverage, and processing status. Separate confirmed issues from review candidates. When comparing runs, report representative added, removed, and remaining findings—not only totals.

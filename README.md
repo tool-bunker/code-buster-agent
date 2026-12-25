@@ -6,7 +6,7 @@ This repository packages one canonical `code-buster` skill for multiple agent ec
 
 ## Requirements
 
-- Code Buster 0.14.0 or newer. Use 1.0.1 or newer for validation of `--only` rule IDs.
+- Code Buster 0.14.0 or newer. Use 1.0.1 or newer for validation of `--only` rule IDs and 1.2.0 or newer for unused export explanations.
 - A local repository to analyze
 
 Verify the CLI before invoking the skill:

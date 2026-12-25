@@ -1,6 +1,6 @@
 {
   "name": "code-buster",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "description": "Map, inspect, and review repositories with the Code Buster static-analysis CLI.",
   "author": {
     "name": "Tool Bunker"
